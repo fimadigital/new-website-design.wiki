@@ -5,4 +5,22 @@ Hi team, please follow these guidelines for development and feel free to comment
 * Currently using Yoast (but discussion over switching to alternative plugin seen on Lion Zeal)
 * Implement a Google maps plugin to see if it's better than the built-in Avada option
 * Get the Twitter feeds coming from the [company account](https://twitter.com/FIMA_Digital) to publish in the footer widgets (TASK FOR JON)
-* Can Julia please start copywriting for the new Southampton SEO page once the homepage edits are complete?
+* Can Julia please start copywriting for the new Southampton SEO page once the homepage edits are complete? (TASK FOR JULIA)
+
+## New Content for Central Section
+
+-- this will need to be placed underneath the sliders please -- 
+
+
+
+### Update the Postal Address and Phone Number
+
+Note for Marc - can you please update all addresses and citations to use the following instead of the old out of date address that was used on the digital marketing agency directories please?
+
+FIMA Digital
+22 Shamrock Way
+Hythe Marina
+Southampton 
+SO45 6DY
+
+02381 980095
