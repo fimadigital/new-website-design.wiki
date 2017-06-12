@@ -1,6 +1,6 @@
 Hi team, please follow these guidelines for development and feel free to comment back and revise using the project management tool on [Trello](https://trello.com) which you should all have login for. This wiki-page addresses issues, concerns, and plans for the FIMA Digital homepage. 
 
-These notes should all be applied to any changes made to the [FIMA Digital Agency Southampton](http://www.fimadigital.co.uk) home page please. 
+These notes should all be applied to any changes made to the FIMA Digital [homepage](http://www.fimadigital.co.uk) please. 
 
 ## Wordpress Plugins Required
 
