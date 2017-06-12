@@ -17,6 +17,10 @@ Hi team, please follow these guidelines for development and feel free to comment
 
 > If you would like to find out more then please complete our contact page (JULIA PLEASE LINK HERE) or call us using the details in the footer of the website to find out how we can help you to increase your online enquiries in 2017 and beyond.
 
+## Avada Theme Updates
+
+I think we still need to complete all the information and details underneath the theme options section in Wordpress. Can Marc please update these making sure that all logos used have the digital marketing keywords used in them - plus web design and SEO if possible - including Southampton terms as well - thanks.
+
 ### Update the Postal Address and Phone Number
 
 Note for Marc - can you please update all addresses and citations to use the following instead of the old out of date address that was used on the digital marketing agency directories please?
