@@ -11,7 +11,11 @@ Hi team, please follow these guidelines for development and feel free to comment
 
 -- this will need to be placed underneath the sliders please -- 
 
+> FIMA Digital is an online marketing agency based in Southampton, Hampshire. We specialise in developing bespoke digital marketing strategies for companies, both national and local. We are very proud of the reviews and testimonials that we have received from our current client-base, and always strive to go the extra mile in terms of customer satisfaction.
 
+We offer a variety of services to our clients including SEO (search engine optimisation), PPC (paid search and Google Adwords), reputation management, digital marketing strategies, web design and more. Plus we also offer free web design services to registered UK charities (three chosen to work with each year).
+
+If you would like to find out more then please complete our contact page (JULIA PLEASE LINK HERE) or call us using the details in the footer of the website to find out how we can help you to increase your online enquiries in 2017 and beyond.
 
 ### Update the Postal Address and Phone Number
 
